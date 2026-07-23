@@ -1,0 +1,44 @@
+## Visual Studio
+.vs/
+x64/
+*.sln.docstates
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio temp files
+*.tlog
+*.log
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.res
+*.exp
+*.lib
+*.recipe
+*.lastbuildstate
+
+## Precompiled headers
+*.gch
+*.pch
+
+## DLLs
+*.dll
